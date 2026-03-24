@@ -1,20 +1,21 @@
 # Road Accidents in Israel — National Overview
 
-**E-Scooter Safety Analytics · Phase 1 of 4**
+**E-Scooter Safety Analytics · Phase 1**
 
 > Part of a longitudinal multi-phase research project on micro-mobility safety in Israel.
-> Presented at **ISTRC Conference, Technion, January 2026**.
+> Final project, Data Analysis + Python Course, Tel Aviv, November 2024.
 
 ---
 
 ## Project Roadmap
 
-| Phase | Scope | Status | Repo |
-|-------|-------|--------|------|
-| **Phase 1** | National overview — all Israel, all vehicle types, 2013–2024 | ✅ Complete | *this repo* |
-| **Phase 2** | Tel Aviv focus — geographic deep-dive into urban crash patterns | 🔄 In progress | — |
-| **Phase 3** | Micromobility — e-scooters & e-bikes, national + Tel Aviv | 🔄 In progress | — |
-| **Phase 4** | Policy recommendations & safety interventions | 📅 Planned | — |
+| Phase | Scope | Period | Status |
+|-------|-------|--------|--------|
+| **Phase 1** | All Israel — all vehicle types, national overview | 2013–2023 | ✅ Complete · *this repo* |
+| **Phase 2** | Tel Aviv micromobility — benchmarking | 2023–Aug 2024 | ✅ Complete |
+| **Phase 3a** | Tel Aviv e-scooters — initial analysis | 2023–Jun 2025 | ✅ Complete |
+| **Phase 3b** | Tel Aviv e-scooters — updated with full 2025 data | 2023–2025 | ✅ Complete |
+| **Phase 4** | Full integration — CBS + GIS + Surveys + Enforcement; helmet & solo crash deep-dives | ongoing | 🔄 In progress |
 
 ---
 
@@ -25,7 +26,7 @@ A national-scope exploratory overview of all road accidents in Israel using **CB
 | Attribute | Value |
 |-----------|-------|
 | Geography | All Israel |
-| Years | 2013–2024 |
+| Years | 2013–2023 |
 | Vehicle records | ~1.17 million |
 | Vehicle types | All (23 categories: private cars, buses, trucks, motorcycles, e-scooters, e-bikes, bicycles, etc.) |
 | Tool | Power BI Desktop |
@@ -37,7 +38,7 @@ A national-scope exploratory overview of all road accidents in Israel using **CB
 
 - **Private cars** dominate crash volume: ~800K of 1.17M vehicle records
 - **Micromobility** (e-scooters + e-bikes + bicycles) represents a growing share, especially post-2020
-- **E-scooters**: 5,646 vehicle records nationally across 2013–2024
+- **E-scooters**: 5,646 vehicle records nationally across 2013–2023
 - **E-bikes**: 15,224 vehicle records nationally
 - Data structured as raw CBS Hebrew-language tables: `involved_hebrew`, `vehicles_hebrew`, `markers_hebrew`
 
@@ -49,7 +50,7 @@ A national-scope exploratory overview of all road accidents in Israel using **CB
 |------|-------------|
 | `road_accidents_project.pbix` | Main Power BI report — full national analysis |
 | `road_accidents_Israel_Mali.pbix` | Power BI report — alternative/extended analysis |
-| `Road_Accidents_Israel_2013-2024.pptx` | Conference presentation (ISTRC, Technion, Jan 2026) |
+| `Road_Accidents_Israel_2013-2024.pptx` | Course final project presentation (Data Analysis + Python Course, Tel Aviv, Nov 2024) |
 
 > **Note:** The `.pbix` files are stored via Git LFS due to their size.
 
