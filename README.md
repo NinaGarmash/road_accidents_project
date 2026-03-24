@@ -46,13 +46,11 @@ A national-scope exploratory overview of all road accidents in Israel using **CB
 
 ## Files in This Repo
 
-| File | Description |
-|------|-------------|
-| `road_accidents_project.pbix` | Main Power BI report — full national analysis |
-| `road_accidents_Israel_Mali.pbix` | Power BI report — alternative/extended analysis |
-| `Road_Accidents_Israel_2013-2024.pptx` | Course final project presentation (Data Analysis + Python Course, Tel Aviv, Nov 2024) |
-
-> **Note:** The `.pbix` files are stored via Git LFS due to their size.
+| File | Description | Download |
+|------|-------------|----------|
+| `road_accidents_project.pbix` | Main Power BI report — full national analysis | [OneDrive](https://1drv.ms/u/c/52d6cdf6c3e9894b/IQAEHVMZUo-2R4WqD-DR96W3AeHVOiTkaA6UL1c9MdS5veA?e=T6CrCE) |
+| `road_accidents_Israel_Mali.pbix` | Power BI report — alternative/extended analysis | [OneDrive](https://1drv.ms/u/c/52d6cdf6c3e9894b/IQDFXWqxm4N9Q4sAtI68tTDtAc4twtaYROc6d5QwpCabZr4?e=V5baEE) |
+| `Road_Accidents_Israel_2013-2024.pptx` | Course final project presentation (Data Analysis + Python Course, Tel Aviv, Nov 2024) | [GitHub](https://github.com/NinaGarmash/road_accidents_project/raw/main/Road_Accidents_Israel_2013-2024.pptx) |
 
 ---
 
