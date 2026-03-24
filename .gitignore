@@ -1,0 +1,4 @@
+# Large raw data files — not tracked in git
+*.csv
+*.xlsx
+*.xls
